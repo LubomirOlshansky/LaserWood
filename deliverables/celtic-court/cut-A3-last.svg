@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="420mm" viewBox="0 0 297 420" fill="none" stroke-width=".12">
+<g id="registration" stroke="black">
+<path d="M4 6L8 6"/>
+<path d="M6 4L6 8"/>
+<path d="M4 414L8 414"/>
+<path d="M6 412L6 416"/>
+<path d="M289 6L293 6"/>
+<path d="M291 4L291 8"/>
+<path d="M289 414L293 414"/>
+<path d="M291 412L291 416"/>
+</g><g id="trim" stroke="red">
+<rect x="12.500" y="23.200" width="63.5" height="88.9"/>
+<rect x="82.000" y="23.200" width="63.5" height="88.9"/>
+<rect x="151.500" y="23.200" width="63.5" height="88.9"/>
+<rect x="221.000" y="23.200" width="63.5" height="88.9"/>
+<rect x="12.500" y="118.100" width="63.5" height="88.9"/>
+<rect x="82.000" y="118.100" width="63.5" height="88.9"/>
+</g></svg>
