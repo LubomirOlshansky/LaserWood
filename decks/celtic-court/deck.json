@@ -1,0 +1,97 @@
+{
+  "name": "celtic-court",
+  "theme": "Celtic Court, a woodland royal household in pen engraving",
+  "palette": [
+    "#000000",
+    "#B3262E",
+    "#FFFFFF"
+  ],
+  "laser_threshold": 155,
+  "figures": {
+    "JS": {
+      "brief": "A young clean-shaven ranger with long swept hair, narrow headband, quiver and upright longbow on the viewer's left.",
+      "status": "accepted",
+      "tries": 1
+    },
+    "QS": {
+      "brief": "A mature wavy-haired queen with a pointed circlet, a dark mantle and a raven-headed ceremonial sceptre on the viewer's left.",
+      "status": "accepted",
+      "tries": 1
+    },
+    "KS": {
+      "brief": "An older king with heavy forked braided beard, sharp leaf crown, white fur mantle and royal axe on the viewer's left.",
+      "status": "accepted",
+      "tries": 1
+    },
+    "AS": {
+      "brief": "Black line art on white. One broad upright SPADE suit symbol with sharp top and flared foot. Compass sun wheel as the single central disc. Two coiling dragon heads emerge at the upper shoulders and look outward.",
+      "status": "accepted",
+      "tries": 1
+    },
+    "JH": {
+      "brief": "A smiling young clean-shaven herald, side braid and flower clasp, holding an upright curled hunting horn on the viewer's left.",
+      "status": "accepted",
+      "tries": 1
+    },
+    "QH": {
+      "brief": "A serene young queen with long flowing waves and a rose circlet, raising a footed chalice engraved with leaves on the viewer's left.",
+      "status": "accepted",
+      "tries": 1
+    },
+    "KH": {
+      "brief": "A kind middle-aged king with a full wavy beard, rounded crown and ermine mantle, holding a tall apple-topped sceptre on the viewer's left.",
+      "status": "accepted",
+      "tries": 1
+    },
+    "AH": {
+      "brief": "One upright HEART with two upper lobes and pointed base, deep crimson #B3262E solid fill, white interwoven paths and black hairline outline. Sun compass wheel in the centre and two serpent heads emerging above its shoulders.",
+      "status": "accepted",
+      "tries": 1
+    },
+    "JD": {
+      "brief": "A young female archer with twin plaits, a simple tunic with diagonal woven sash, quiver behind shoulder and a tall curved bow on the viewer's left.",
+      "status": "accepted",
+      "tries": 1
+    },
+    "QD": {
+      "brief": "A proud queen with a diamond-set circlet and long crimped hair, holding a flared drinking horn upright on the viewer's left.",
+      "status": "accepted",
+      "tries": 1
+    },
+    "KD": {
+      "brief": "A stern bald-templed king with squared beard, diamond-set crown, fur shoulders and an upright sword on the viewer's left.",
+      "status": "accepted",
+      "tries": 1
+    },
+    "AD": {
+      "brief": "One tall DIAMOND (straight sided lozenge). Solid deep crimson #B3262E with white interwoven paths, black hairline outline. Central square knot in a circular seal. Four projecting serpent heads, one at each point. Keep the diamond silhouette obvious.",
+      "status": "accepted",
+      "tries": 2
+    },
+    "JC": {
+      "brief": "A young freckled warrior with unruly curls and a cloak fastened on one shoulder, holding a tall leaf-tipped spear on the viewer's left.",
+      "status": "accepted",
+      "tries": 1
+    },
+    "QC": {
+      "brief": "An elder queen with braided wavy hair, a clover circlet and a spiral-tipped wooden distaff wound with flax on the viewer's left.",
+      "status": "accepted",
+      "tries": 1
+    },
+    "KC": {
+      "brief": "A broad smiling king with long mustache, single braided beard, oak-leaf crown and large curled drinking horn raised on the viewer's left.",
+      "status": "accepted",
+      "tries": 1
+    },
+    "AC": {
+      "brief": "Black line art on white. One upright CLUB, precisely three round lobes like a trefoil, short flared stem below. Three separate triskele medallions, one in each lobe. Two serpent heads grow from upper shoulders.",
+      "status": "accepted",
+      "tries": 1
+    },
+    "JOKER": {
+      "brief": "A mischievous handsome male jester, pointed hood with curling tips and bells, scalloped collar and prominent sun compass disc on chest. One carved beast-head staff on viewer's RIGHT. Keep upper LEFT blank.",
+      "status": "accepted",
+      "tries": 1
+    }
+  }
+}
