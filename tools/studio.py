@@ -22,6 +22,10 @@ class Deck:
         self.base = ROOT / 'decks' / name
         self.out = ROOT / 'out' / name
         self.data = json.loads((self.base / 'deck.json').read_text(encoding='utf8'))
+        self.design = self.data.get('design', 'classic')
+        if self.design not in ('classic', 'runic'):
+            raise ValueError('Unknown frame and back design')
+        self.masters = LOCK if self.design == 'classic' else LOCK/self.design
         self.figures = self.data['figures']
         if self.data['name'] != name or not self.data['theme'] or set(self.figures) != set(FIGURES):
             raise ValueError('Expected matching name, theme and exactly 17 figure IDs')

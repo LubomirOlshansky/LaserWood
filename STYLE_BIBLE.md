@@ -94,3 +94,5 @@ Read the photograph after turning a card until its upper-right rank is upright. 
 ## 10. Proofing after composition
 
 A white source rectangle can erase the top braid even when the figure itself fits. Leave the first 127 px of the card clear of the half portrait. Keep the braid under the index below the last letter of JOKER. Check the half-turn at full size before approving the contact sheet.
+
+Several original portraits include a fine solid baseline at the waist. Ask for a straight crop without a pen stroke across the bottom. The composer trims near-solid rules in the last 1% before rotation and engraving. Check the folds for a broad dark band as well. If the hatching itself merges, request a local edit with more white space between lines and count the try.

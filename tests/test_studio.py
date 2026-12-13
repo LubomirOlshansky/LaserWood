@@ -1,4 +1,4 @@
-"""Run with python3 -m unittest discover -s tests after building Celtic Court."""
+"""Run with python3 -m unittest discover -s tests after building both decks."""
 import json
 import re
 import unittest
@@ -8,14 +8,19 @@ import zlib
 import numpy as np
 from PIL import Image
 from tools.numbers import layout
+from tools.compose import blank
+from tools.pips import mask
 from tools.studio import CARDS, Deck, FIGURES, ROOT
 from tools.vectorize import trace
 
 
 class Proof(unittest.TestCase):
+    name = 'celtic-court'
+    design = 'classic'
+
     @classmethod
     def setUpClass(cls):
-        cls.deck = Deck('celtic-court')
+        cls.deck = Deck(cls.name)
         cls.out = cls.deck.out
 
     def test_gate(self):
@@ -26,7 +31,7 @@ class Proof(unittest.TestCase):
             self.assertEqual(row['status'], 'accepted')
             for n in range(1, row['tries']+1):
                 self.assertIn(key if n == 1 else f'{key}-{n}', prompts)
-                self.assertEqual(log.count(f'| celtic-court | {key} | {n} |'),1)
+                self.assertEqual(log.count(f'| {self.name} | {key} | {n} |'),1)
             with Image.open(self.deck.source(key)) as im:
                 im.verify()
 
@@ -44,6 +49,8 @@ class Proof(unittest.TestCase):
                 self.assertEqual(bool(red.any()),key.startswith('JOKER') or key[-1] in 'HD')
                 if key[0] in 'JQK':
                     np.testing.assert_array_equal(rgb,rgb[::-1,::-1])
+        self.assertEqual(self.deck.design, self.design)
+        self.assertEqual((self.out/'back.png').read_bytes(), (self.deck.masters/'back.png').read_bytes())
         with Image.open(self.out/'back.png') as im:
             rgb = np.asarray(im)
             np.testing.assert_array_equal(rgb,rgb[::-1,::-1])
@@ -53,6 +60,26 @@ class Proof(unittest.TestCase):
         for path in previews:
             src = self.out if path.name=='contact-sheet.png' else folder
             self.assertEqual(path.read_bytes(), (src/path.name).read_bytes())
+
+    def test_clearance(self):
+        for key in CARDS:
+            with self.subTest(key=key), Image.open(self.out/'cards'/f'{key}.png') as im:
+                # The portrait and interior pips cannot erase rails, indices or braids.
+                empty = blank(self.deck,key)
+                # Exclude the intentional two-row hairline at the rotation.
+                for box in ((0,0,109,524),(665,0,750,524),(0,0,570,127),
+                            (0,526,85,1050),(665,526,750,1050)):
+                    self.assertEqual(im.crop(box).tobytes(), empty.crop(box).tobytes())
+                if not key.startswith('JOKER'):
+                    actual = np.asarray(im.crop((674,94,720,140)).convert('L'))
+                    inside = np.asarray(mask(key[-1],46)) > 240
+                    self.assertTrue((actual[inside] < 120).all())
+                if key[0] in 'JQK':
+                    # After the centre hairline, expect hatching, not a rule or a gap.
+                    waist = np.asarray(im.convert('L'))[523,180:570]
+                    coverage = (waist < 160).mean()
+                    self.assertGreater(coverage, .08)
+                    self.assertLess(coverage, .8)
 
     def test_pips(self):
         for n in range(2,11):
@@ -83,9 +110,15 @@ class Proof(unittest.TestCase):
                 pdf = (self.out/f'{name}{suffix}.pdf').read_bytes()
                 self.assertIn(f'/MediaBox [0 0 {w*72/25.4:.5f} {h*72/25.4:.5f}]'.encode(),pdf)
                 result = []
+                if name == 'backs':
+                    with Image.open(self.deck.masters/'back.png') as back:
+                        expected = back.tobytes()
+                    self.assertEqual(pdf.count(b'/Subtype /Image '), 1)
                 for m in re.finditer(rb'/Length (\d+) /Filter /FlateDecode >>\nstream\n',pdf):
                     data = zlib.decompress(pdf[m.end():m.end()+int(m[1])])
                     if not data.startswith(b'2.834'):
+                        if name == 'backs':
+                            self.assertEqual(data, expected)
                         continue
                     pos = re.findall(rb'q 63.5 0 0 88.9 ([\d.]+) ([\d.]+) cm',data)
                     self.assertEqual(data.count(b' l S'),8+8*len(pos))
@@ -106,3 +139,8 @@ class Proof(unittest.TestCase):
                     self.assertAlmostEqual(float(rect.get('x')),x)
                     self.assertAlmostEqual(float(rect.get('y')),h-y-88.9)
                     self.assertEqual((rect.get('width'),rect.get('height')),('63.5','88.9'))
+
+
+class NorseProof(Proof):
+    name = 'norse-sagas'
+    design = 'runic'

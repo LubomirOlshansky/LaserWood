@@ -20,8 +20,8 @@ def glyph(im, rank, y, height, color):
     im.paste(color, (x,y,x+w,y+height), m)
 
 
-def blank(key):
-    im = on_white(LOCK/'frame.png')
+def blank(deck, key):
+    im = on_white(deck.masters/'frame.png')
     if key.startswith('JOKER'):
         # Drop the side braid below the longer five-letter index.
         strip = im.crop((666,140,695,250))
@@ -37,9 +37,9 @@ def blank(key):
     return im
 
 
-def artwork(deck, key):
+def artwork(deck, key, source=None):
     """Map paper and edge coverage to the press inks before resizing."""
-    src = on_white(deck.source(key))
+    src = on_white(source or deck.source(key))
     rgb = np.asarray(src, dtype=np.float32)
     r, g, _ = rgb.transpose(2,0,1)
     tone = np.clip((g-38)/190, 0, 1)
@@ -54,12 +54,22 @@ def artwork(deck, key):
     box = im.convert('L').point(lambda v: 255 if v < 185 else 0).getbbox()
     if not box:
         raise ValueError(f'{key} has no ink')
-    return im.crop(box)
+    im = im.crop(box)
+    if not key.startswith('A'):
+        # A short horizontal baseline can double into a dark bar at rotation.
+        # Only trim a near-solid rule in the bottom 1% of the waist crop.
+        tail = max(1, im.height//100)
+        rows = np.asarray(im.convert('L'))[-tail:]
+        rules = np.flatnonzero((rows < 160).mean(axis=1) > .85)
+        if rules.size:
+            bottom = im.height-tail+int(rules[0])
+            im = im.crop((0, 0, im.width, max(1, bottom-2)))
+    return im
 
 
-def compose(deck, key):
-    im = blank(key)
-    art = artwork(deck, key)
+def compose(deck, key, source=None):
+    im = blank(deck, key)
+    art = artwork(deck, key, source)
     if key.startswith('A'):
         art = ImageOps.contain(art, (530,790), Image.Resampling.LANCZOS)
         im.paste(art, ((W-art.width)//2,(H-art.height)//2))
@@ -76,6 +86,8 @@ def compose(deck, key):
             region = im.crop((px-size//2-3, py-size//2-3, px+size//2+3, py+size//2+3))
             if region.convert('L').getextrema()[0] > 200:
                 break
+        else:
+            raise ValueError(f'{key} leaves no room for its suit pip')
         pip(im, 'S' if joker else key[-1], px, py, size)
         if not joker:
             pip(im, key[-1], 649, 105, 29)
@@ -96,5 +108,12 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--deck', required=True)
     parser.add_argument('--card', choices=FIGURES)
+    parser.add_argument('--candidate', help='Proof an unapproved source PNG in out/NAME/review')
     args = parser.parse_args()
+    if args.candidate:
+        if not args.card:
+            parser.error('--candidate requires --card')
+        deck = Deck(args.deck)
+        save(compose(deck, args.card, args.candidate), deck.out/'review'/f'{args.card}-proof.png')
+        raise SystemExit
     build(Deck(args.deck), [args.card] if args.card else FIGURES)

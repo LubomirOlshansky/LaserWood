@@ -7,7 +7,7 @@ if not __package__:
 
 import argparse
 from PIL import Image, ImageDraw, ImageFilter
-from tools.studio import Deck, CARDS, LOCK, on_white, save
+from tools.studio import Deck, CARDS, on_white, save
 
 
 def build(deck):
@@ -22,7 +22,7 @@ def build(deck):
     save(grid,deck.out/'contact-sheet.png')
     fan = Image.new('RGB',(3190,1590),'#203C38')
     for i,key in enumerate(('back','KS','QD','JC','AH')):
-        face = card(key) if key != 'back' else on_white(LOCK/'back.png')
+        face = card(key) if key != 'back' else on_white(deck.masters/'back.png')
         alpha = Image.new('L',face.size)
         ImageDraw.Draw(alpha).rounded_rectangle((0,0,749,1049),35,255)
         face.putalpha(alpha)

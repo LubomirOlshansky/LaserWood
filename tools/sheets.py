@@ -7,7 +7,7 @@ if not __package__:
 
 import argparse
 import zlib
-from tools.studio import CARDS, Deck, LOCK, on_white
+from tools.studio import CARDS, Deck, on_white
 
 TW, TH = 63.5, 88.9
 DX, DY = TW+6, TH+6
@@ -73,7 +73,7 @@ def sheet(deck, suffix, backs):
     top = (h-rows*DY)/2+3
     pdf = PDF()
     if backs:
-        back = pdf.image(LOCK/'back.png')
+        back = pdf.image(deck.masters/'back.png')
     for start in range(0,len(CARDS),count):
         # PDF origin at bottom left. Keep the raster upright.
         cmd = [f'{72/25.4:.9f} 0 0 {72/25.4:.9f} 0 0 cm 0.12 w 0 G']

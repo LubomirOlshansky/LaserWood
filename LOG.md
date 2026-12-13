@@ -22,7 +22,33 @@
 | celtic-court | KC | 1 | Pass | Oak leaves, braided beard and raised horn. Four fingers plus opposing thumb, woven horn band. |
 | celtic-court | JOKER | 1 | Pass | Bells, sun disc, beast staff on right. Four curled fingers, thumb behind staff. Hood weave clear. |
 | celtic-court | AD | 2 | Pass | All four heads now project. Simpler continuous ribbons around the square centre seal, full tips visible. |
+| celtic-court | QS | 2 | Pass | Reopened after print-size review. Opened dense cloak hatching at waist, preserved raven, pointed circlet, woven cuff and four fingers plus thumb. Prior source in history/QS-1.png. |
 
 ## Composition proof
 
 The original half-card paste covered the top-left braid on the spade courts. Starting portraits at or below y = 127 restored the band. Moving the Joker braid below the last letter removed an index overlap. These were shared layout fixes and used no generation attempts.
+
+On the second review, the Celtic queen of spades needed a cloak edit. Average ink coverage in the centre 400 pixels of the last 40 portrait rows dropped from 59% to 25% after the edit and baseline trim. The common crop now removes solid bottom rules before rotation. On JH the last visible row went from 82% ink to 34%. Inspected all 12 courts and both copies of the Joker. The original index and braid placements were clear.
+
+## Norse Sagas
+
+| Deck | Card | Try | Verdict | Observation and fix |
+| --- | --- | --- | --- | --- |
+| norse-sagas | KS | 1 | Pass | Patch, forked beard and ravens clear, four fingers and thumb tip. Open plait on staff, waist meets rotation. |
+| norse-sagas | AS | 1 | Pass | Eight branching spokes and two complete dragon heads, clear black weave with open counters. Tips clear rails. |
+| norse-sagas | JS | 1 | Pass | Star and swept braid distinct. Four fingers, thumb behind horn. Woven horn fits under rail. |
+| norse-sagas | QS | 1 | Pass | Veiled Frigg and flax, four fingers with thumb edge, regular staff braid. No pip or seam gap. |
+| norse-sagas | JH | 1 | Pass | Three apples, plaits and flower. Four fingers plus thumb tip, open woven cuff. Leaves clear the band. |
+| norse-sagas | QH | 1 | Pass | Falcon feather, necklace and cat clasp read clearly. Four fingers with thumb behind, woven cuff. Clean corners and waist. |
+| norse-sagas | KH | 1 | Pass | Sun crown, clasp and blossoms distinct, four curled fingers and thumb, open cuff weave. Crown clears rail. |
+| norse-sagas | AH | 1 | Pass | Striped drakkar sail and waves visible, twin serpent heads fully inside rails. White weave open on press red. |
+| norse-sagas | JD | 1 | Pass | Tied hair, dragon clasp and coiling Fafnir clear. Four fingers plus thumb, staff plait reads through rotation. |
+| norse-sagas | QD | 1 | Pass | Heavy plait and wheat sheaf, four fingers with thumb above. Open collar weave, wheat tips clear the band. |
+| norse-sagas | KD | 1 | Pass | Mjolnir and lightning clasp read at scale. Four fingers and opposing thumb. Open interlace on cuff, no seam bar. |
+| norse-sagas | AD | 1 | Pass | Four projecting heads, handle up, Mjolnir in a round seal. White angular knots on red clear both side rails. |
+| norse-sagas | JC | 1 | Pass | Bossed shield, wheel clasp and high plait clear. Four fingers and thumb tip, regular staff weave, open corners. |
+| norse-sagas | QC | 1 | Pass | Hood, snowflake and howling wolf distinct. Four fingers and thumb, alternating plait, full tip clear of runes. |
+| norse-sagas | KC | 1 | Pass | Balanced scales, braided beard and wolf badge. Four fingers and thumb tip. Staff weave and cloak folds clear at scale. |
+| norse-sagas | AC | 1 | Reject | Tree and dragons read, but pointed summit makes this a spade beside club indices. Replace outline with three circular lobes using the approved Celtic club for shape. |
+| norse-sagas | AC | 2 | Pass | Three circular lobes now match the index. Yggdrasil canopy and woven roots legible between two projecting heads. Clear rails. |
+| norse-sagas | JOKER | 1 | Pass | Loki in a bell hood, spiral clasp and compass. Four fingers, thumb hidden by the right-hand staff. Hood braid clear, single spade opposite. |

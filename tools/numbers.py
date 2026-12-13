@@ -20,8 +20,8 @@ def layout(n):
     return [(x,y) for x in (225,525) for y in rows] + [(375,y) for y in middle.get(n, [])]
 
 
-def number(n, suit):
-    im = blank(str(n)+suit)
+def number(deck, n, suit):
+    im = blank(deck, str(n)+suit)
     for x,y in layout(n):
         pip(im, suit, x, y, 118 if n < 9 else 108, y > H/2)
     return im
@@ -30,7 +30,7 @@ def number(n, suit):
 def build(deck):
     for s in SUITS:
         for n in range(2,11):
-            save(number(n,s), deck.out/'cards'/f'{n}{s}.png')
+            save(number(deck,n,s), deck.out/'cards'/f'{n}{s}.png')
 
 
 if __name__ == '__main__':

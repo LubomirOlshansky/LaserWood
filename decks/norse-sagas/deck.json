@@ -1,0 +1,100 @@
+{
+  "name": "norse-sagas",
+  "theme": "Norse Sagas, gods and heroes of the north in pen engraving",
+  "palette": [
+    "#000000",
+    "#B3262E",
+    "#FFFFFF"
+  ],
+  "laser_threshold": 155,
+  "design": "runic",
+  "concept": "A boxed gift for saga readers. The Vegvisir spade repeats on the lid. Spades keep watch, hearts guard the orchard, diamonds celebrate treasure and clubs stand for the wild.",
+  "exceptions": "Cast and attributes below replace rank conventions. Each ace has a single saga seal instead of Celtic roundels. Angular rune-inspired knots, no inscriptions. Code adds a band of runes, paired ships and a compass back.",
+  "figures": {
+    "KS": {
+      "brief": "Odin, an old king with one black eye patch, long silver forked beard, swept-back hair under a low circlet, raven brooch and an upright carved raven staff on the viewer's left.",
+      "status": "accepted",
+      "tries": 1
+    },
+    "AS": {
+      "brief": "A tall upright black-line spade with pointed summit, two rounded shoulders, short flared foot, two small outward dragon heads projecting above the shoulders and a single central circular Vegvisir compass with eight distinct branching staves.",
+      "status": "accepted",
+      "tries": 1
+    },
+    "JS": {
+      "brief": "Heimdall, a vigilant youthful man with swept high hair and a temple braid, star brooch and large curling Gjallarhorn raised on the viewer's left.",
+      "status": "accepted",
+      "tries": 1
+    },
+    "QS": {
+      "brief": "Frigg, a mature queen with a veiled circlet over long waves, ring brooch and a tall distaff wound with flax on the viewer's left.",
+      "status": "accepted",
+      "tries": 1
+    },
+    "JH": {
+      "brief": "Idunn, a young woman with thick twin plaits, blossom brooch and an upright leafy apple bough bearing three apples on the viewer's left.",
+      "status": "accepted",
+      "tries": 1
+    },
+    "QH": {
+      "brief": "Freya, a regal woman with loose tumbling curls, cat brooch, slim circlet and a broad jewelled necklace, holding a large falcon feather on the viewer's left.",
+      "status": "accepted",
+      "tries": 1
+    },
+    "KH": {
+      "brief": "Baldr, a smiling young king with luminous pale flowing hair and short curly beard, sunburst crown, sun clasp and a flowering branch on the viewer's left.",
+      "status": "accepted",
+      "tries": 1
+    },
+    "AH": {
+      "brief": "A tall upright heart with twin rounded lobes, pointed base, two small outward serpent heads projecting over its shoulders and a round sun seal enclosing a single white drakkar longship with a striped sail on red waves.",
+      "status": "accepted",
+      "tries": 1
+    },
+    "JD": {
+      "brief": "Sigurd, a clean-shaven young hero with swept locks tied back, dragon brooch and a tall ceremonial staff carved as the coiling dragon Fafnir on the viewer's left.",
+      "status": "accepted",
+      "tries": 1
+    },
+    "QD": {
+      "brief": "Sif, a serene queen with a simple circlet over long straight hair in one heavy braid, oval wheat brooch and a bound sheaf of ripe wheat on the viewer's left.",
+      "status": "accepted",
+      "tries": 1
+    },
+    "KD": {
+      "brief": "Thor, a powerful king with unruly wavy hair, thick square braided beard, lightning brooch and unmistakable short-handled broad Mjolnir hammer held high on the viewer's left.",
+      "status": "accepted",
+      "tries": 1
+    },
+    "AD": {
+      "brief": "A tall upright straight-sided diamond with four separate small projecting serpent heads outside the four points and a round central seal containing a white Mjolnir pendant with handle up and broad hammer head down.",
+      "status": "accepted",
+      "tries": 1
+    },
+    "JC": {
+      "brief": "An adult shield-maiden with cropped temples and a high braided ponytail, wheel brooch and an upright standard with a small round bossed shield as its finial on the viewer's left.",
+      "status": "accepted",
+      "tries": 1
+    },
+    "QC": {
+      "brief": "Skadi, a stern queen with dark waves under a fur hood with a narrow circlet, snowflake clasp and a wolf-head staff on the viewer's left.",
+      "status": "accepted",
+      "tries": 1
+    },
+    "KC": {
+      "brief": "Tyr, a grizzled king with a single long beard braid and swept side-parted hair, low angular crown, wolf brooch and an upright justice sceptre topped by scales on the viewer's left.",
+      "status": "accepted",
+      "tries": 1
+    },
+    "AC": {
+      "brief": "A tall upright black-line club with three clearly rounded lobes, short flared foot, two small outward dragon heads above its side lobes and one central circular Yggdrasil seal with spreading tree canopy and interlaced roots.",
+      "status": "accepted",
+      "tries": 2
+    },
+    "JOKER": {
+      "brief": "Loki, a sly smiling male trickster with a pointed floppy jester hood with bells over dark curls, spiral clasp, large compass disc on chest and a carved serpent staff on the viewer's RIGHT.",
+      "status": "accepted",
+      "tries": 1
+    }
+  }
+}

@@ -8,17 +8,17 @@ if not __package__:
 import argparse
 import shutil
 from tools import compose, contact_sheet, frame, numbers, pips, sheets, vectorize
-from tools.studio import Deck, LOCK
+from tools.studio import Deck
 
 
 def build(deck):
     deck.check()
-    for master in (frame,pips):
-        master.build()
+    frame.build(deck.design)
+    pips.build()
     for stage in (numbers,compose,sheets,vectorize,contact_sheet):
         print(stage.__name__,flush=True)
         stage.build(deck)
-    shutil.copyfile(LOCK/'back.png',deck.out/'back.png')
+    shutil.copyfile(deck.masters/'back.png',deck.out/'back.png')
     preview = deck.base/'preview'
     preview.mkdir(exist_ok=True)
     shutil.copyfile(deck.out/'contact-sheet.png',preview/'contact-sheet.png')
