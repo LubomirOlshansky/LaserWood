@@ -1,0 +1,245 @@
+{
+  "voices": [
+    {
+      "id": "maker",
+      "character": "Warm male craftsman in his forties",
+      "language": "en",
+      "style": "Close, resonant, intimate English. Gentle Nordic gravity, relaxed consonants, subtle smile. No announcer pitch or theatrical growl. Rivne sounds like REEV-neh. Say LaserWoodUA as Laser Wood You Ay."
+    }
+  ],
+  "lines": [
+    {
+      "file": "vo_s01.mp3",
+      "film": "short",
+      "voice": "maker",
+      "text": "What if their gift could keep a secret?",
+      "delivery": "A single connected thought. Curious, draw us close.",
+      "start_s": 0.16,
+      "max_s": 3.5
+    },
+    {
+      "file": "vo_s02.mp3",
+      "film": "short",
+      "voice": "maker",
+      "text": "Slide the back.",
+      "delivery": "A single connected thought. Understated, warm and conversational. Leave room for the sound of wood.",
+      "start_s": 4.05,
+      "max_s": 2.4
+    },
+    {
+      "file": "vo_s03.mp3",
+      "film": "short",
+      "voice": "maker",
+      "text": "Engrave their name in any language.",
+      "delivery": "A single connected thought. Understated, warm and conversational. Leave room for the sound of wood.",
+      "start_s": 7.05,
+      "max_s": 4.15
+    },
+    {
+      "file": "vo_s04.mp3",
+      "film": "short",
+      "voice": "maker",
+      "text": "Find us on Etsy. Laser Wood U A.",
+      "delivery": "A single connected thought. Gently inviting and fluid, clear final letters. Fit in three seconds.",
+      "start_s": 11.6,
+      "max_s": 3.22
+    },
+    {
+      "file": "vo_l01.mp3",
+      "film": "long",
+      "voice": "maker",
+      "text": "What do you give someone",
+      "delivery": "A single connected thought. Curious, draw us close.",
+      "start_s": 0.22,
+      "max_s": 2.65
+    },
+    {
+      "file": "vo_l02.mp3",
+      "film": "long",
+      "voice": "maker",
+      "text": "who keeps every letter?",
+      "delivery": "A single connected thought. Understated, warm and conversational. Leave room for the sound of wood.",
+      "start_s": 3,
+      "max_s": 2.73
+    },
+    {
+      "file": "vo_l03.mp3",
+      "film": "long",
+      "voice": "maker",
+      "text": "In our family workshop in Rivne, Ukraine,",
+      "delivery": "A single connected thought. Understated, warm and conversational. Leave room for the sound of wood.",
+      "start_s": 6,
+      "max_s": 3.95
+    },
+    {
+      "file": "vo_l04.mp3",
+      "film": "long",
+      "voice": "maker",
+      "text": "we trace each rune with a laser,",
+      "delivery": "A single connected thought. Understated, warm and conversational. Leave room for the sound of wood.",
+      "start_s": 10.1,
+      "max_s": 3.7
+    },
+    {
+      "file": "vo_l05.mp3",
+      "film": "long",
+      "voice": "maker",
+      "text": "then finish the wood by hand.",
+      "delivery": "A single connected thought. Understated, warm and conversational. Leave room for the sound of wood.",
+      "start_s": 14,
+      "max_s": 2.8
+    },
+    {
+      "file": "vo_l06.mp3",
+      "film": "long",
+      "voice": "maker",
+      "text": "A book opens into a keepsake box.",
+      "delivery": "A single connected thought. Understated, warm and conversational. Leave room for the sound of wood.",
+      "start_s": 17.3,
+      "max_s": 4.3
+    },
+    {
+      "file": "vo_l07.mp3",
+      "film": "long",
+      "voice": "maker",
+      "text": "Behind the Tree of Life, a secret compartment.",
+      "delivery": "A single connected thought. Understated, warm and conversational. Leave room for the sound of wood.",
+      "start_s": 22,
+      "max_s": 4.7
+    },
+    {
+      "file": "vo_l08.mp3",
+      "film": "long",
+      "voice": "maker",
+      "text": "For the writer, a leather notebook.",
+      "delivery": "A single connected thought. Understated, warm and conversational. Leave room for the sound of wood.",
+      "start_s": 27,
+      "max_s": 3.7
+    },
+    {
+      "file": "vo_l09.mp3",
+      "film": "long",
+      "voice": "maker",
+      "text": "A calendar to keep, year after year.",
+      "delivery": "A single connected thought. Understated, warm and conversational. Leave room for the sound of wood.",
+      "start_s": 31,
+      "max_s": 2.8
+    },
+    {
+      "file": "vo_l10.mp3",
+      "film": "long",
+      "voice": "maker",
+      "text": "And for game night, cards.",
+      "delivery": "A single connected thought. Understated, warm and conversational. Leave room for the sound of wood.",
+      "start_s": 34.2,
+      "max_s": 2.55
+    },
+    {
+      "file": "vo_l11.mp3",
+      "film": "long",
+      "voice": "maker",
+      "text": "Choose a symbol they love.",
+      "delivery": "A single connected thought. Understated, warm and conversational. Leave room for the sound of wood.",
+      "start_s": 37,
+      "max_s": 2.85
+    },
+    {
+      "file": "vo_l12.mp3",
+      "film": "long",
+      "voice": "maker",
+      "text": "Add their name in any language.",
+      "delivery": "A single connected thought. Understated, warm and conversational. Leave room for the sound of wood.",
+      "start_s": 40,
+      "max_s": 3.8
+    },
+    {
+      "file": "vo_l13.mp3",
+      "film": "long",
+      "voice": "maker",
+      "text": "Handmade in Rivne since twenty seventeen.",
+      "delivery": "A single connected thought. Understated, warm and conversational. Leave room for the sound of wood.",
+      "start_s": 44,
+      "max_s": 4.15
+    },
+    {
+      "file": "vo_l14.mp3",
+      "film": "long",
+      "voice": "maker",
+      "text": "Find us on Etsy. Laser Wood U A.",
+      "delivery": "A single connected thought. Gently inviting and fluid, clear final letters. Fit in three seconds.",
+      "start_s": 48.55,
+      "max_s": 3.25
+    }
+  ],
+  "music": [
+    {
+      "file": "music_short.mp3",
+      "film": "short",
+      "seconds": 15,
+      "prompt": "Original intimate Nordic chamber folk instrumental, no voices or chants. Fingerpicked lyre, warm bowed Hardanger fiddle, low muted frame drum, woody transients and breathing spaces under a quiet narrator. Cinematic, tender, handmade. No trailer brass or synths. Begin on a bright pluck, soft pulse enters at four seconds, lift at seven, resolve at twelve and ring out gently by 15."
+    },
+    {
+      "file": "music_long.mp3",
+      "film": "long",
+      "seconds": 52,
+      "prompt": "Original intimate Nordic chamber folk instrumental, no voices or chants. Fingerpicked lyre, warm bowed Hardanger fiddle, low muted frame drum, woody transients and breathing spaces under a quiet narrator. Cinematic, tender, handmade. No trailer brass or synths. Single resonant pluck, soft low strings enter at six, frame drum at seventeen, lyrical lift from twenty seven, strip down at thirty seven, resolve warmly at forty nine and decay to silence by 52."
+    }
+  ],
+  "sfx": [
+    {
+      "file": "sfx_1.mp3",
+      "prompt": "Fine sizzling laser engraver tracing dry wood, close crackling bright hiss and tiny pops. Isolated natural foley, no speech.",
+      "seconds": 4
+    },
+    {
+      "file": "sfx_2.mp3",
+      "prompt": "Soft hearth ambience, tiny embers ticking, no music. Isolated natural foley, no speech.",
+      "seconds": 12
+    },
+    {
+      "file": "sfx_3.mp3",
+      "prompt": "Small wooden hinged box opens, quiet brass hinge creak and soft stop. Isolated natural foley, no speech.",
+      "seconds": 2
+    },
+    {
+      "file": "sfx_4.mp3",
+      "prompt": "Tiny antique metal clasp clicks open once. Isolated natural foley, no speech.",
+      "seconds": 1
+    },
+    {
+      "file": "sfx_5.mp3",
+      "prompt": "Sliding wooden panel, friction then a satisfying small wooden stop. Isolated natural foley, no speech.",
+      "seconds": 2
+    },
+    {
+      "file": "sfx_6.mp3",
+      "prompt": "Soft dry cloth rubbing and polishing a hardwood surface, two strokes. Isolated natural foley, no speech.",
+      "seconds": 3
+    },
+    {
+      "file": "sfx_7.mp3",
+      "prompt": "Thick journal pages flutter past, dry paper. Isolated natural foley, no speech.",
+      "seconds": 2
+    },
+    {
+      "file": "sfx_8.mp3",
+      "prompt": "Single small wooden block set down on a desk. Isolated natural foley, no speech.",
+      "seconds": 1
+    },
+    {
+      "file": "sfx_9.mp3",
+      "prompt": "A clean fan of playing cards spreads on felt, crisp paper flurry. Isolated natural foley, no speech.",
+      "seconds": 2
+    },
+    {
+      "file": "sfx_10.mp3",
+      "prompt": "Folded letter rustling gently. Isolated natural foley, no speech.",
+      "seconds": 2
+    },
+    {
+      "file": "sfx_11.mp3",
+      "prompt": "Soft resonant knock on a hollow wooden box. Isolated natural foley, no speech.",
+      "seconds": 1
+    }
+  ]
+}
