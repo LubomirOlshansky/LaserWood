@@ -1,15 +1,22 @@
-# Prepare a listing
+# Draft an Etsy listing
 
-Use after a physical proof, or to plan a product shoot.
+**When to use** — Plan photographs or describe a tested deck. Use the [marketing plan](../../MARKETING.md) for offers and launch ideas.
 
-**Hard rules** Use real approved faces. No invented material, delivery, review or historical claims. Distinguish downloads, refills and boxed sets. Disclose AI use and any production partner. Follow the photography guidance linked in docs/research.md. Do not publish automatically.
+**Hard rules** — Only Vladik publishes or buys ads. Use original photos of the actual physical offer. Label mockups clearly. Disclose AI-assisted illustration, the maker’s contribution and any production partner. Never invent materials, reviews, shipping promises or historical claims.
 
-1. Run `python3 tools/contact_sheet.py --deck celtic-court`. Count the rows and check the contact sheet at zoom. Use fan.png as a mockup to plan the shot. Photograph the actual cards with the ace forward, the lid open and closed, one detail and a back beside a ruler.
-2. Draft a specific title such as “Celtic Court playing cards, 54 poker-size cards with knotwork aces”. Add “engraved wooden box” only to that offer.
-3. Lead with what arrives. Example copy follows.
+## Steps
 
-> Deal a court of archers, queens and kings. Four interlaced aces lead 52 playing cards and two matching jokers. Each card measures 63.5 × 88.9 mm. I used AI to create the figure and ace illustrations and laid out the deck with a custom frame and suit symbols.
+1. Choose one offer with Vladik. Keep cards alone, cards with an engraved box and a printable download separate. Confirm quantities, actual dimensions, contents, finish, personalisation, price and dispatch details. Flag unknowns for Vladik.
+2. Copy the checked contact sheet to finished/4-Etsy-images/all-cards.png. Arrange a few finished PNGs in a fan as fan-mockup.png for planning. Photograph a real hand of cards with an ace forward, the back, a close detail and a ruler. For the boxed set, show the open box and the closed lid.
+3. Name the product first. For example, “Celtic Court playing cards, 54 poker-size cards with knotwork aces”. Mention a box only if it comes with the order.
+4. Lead with what arrives. Adapt this draft after checking the proof and who did the work.
 
-4. Confirm seller contribution before using first person. Add actual paper, finish, box dimensions, personalisation limits, dispatch details and partner where relevant. For a digital listing give file types, print settings and usage terms and say no parcel ships.
+> You’ll receive 52 playing cards and two matching Jokers. Each card measures 63.5 × 88.9 mm. I used AI to illustrate the figures and ace centres, then assembled the cards with the workshop’s frames and suit symbols.
 
-**Check** Match title, photos, variants and contents to the proof. Confirm that the listing description discloses AI and that the thumbnail stays readable.
+5. Add the verified details and relevant search phrases. For a download list the exact files, paper sizes, print scale, trimming instructions and usage terms. Say clearly that no parcel ships.
+
+## Gate
+
+Match the title, phone thumbnail, description, options and price to the tested offer. Check the AI and partner disclosures against [Etsy’s seller policy](https://www.etsy.com/legal/sellers/). Show Vladik the draft and leave it unpublished.
+
+**Log** — In LOG.md record the deck, offer, draft title, photo locations, missing facts and Vladik’s decision. Save the draft with the deck, separate from customer files.

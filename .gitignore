@@ -1,5 +1,1 @@
-out/
-__pycache__/
-*.tmp
 .DS_Store
-.venv/

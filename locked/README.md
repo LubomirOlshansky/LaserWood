@@ -1,3 +1,15 @@
-The SVG and PNG masters come from frame.py and pips.py. The index masks in type/ are fixed raster impressions of DejaVu Serif Bold at 300 px cropped to their ink bounds. No system font is needed for a build.
+# Saved parts for every deck
 
-The default frame and back are Celtic Court's. The runic/ pair is selected with `"design": "runic"` in deck.json. Each full build regenerates its own pair. Both use the same pips and type.
+Choose one matching pair. Use copies and leave these originals untouched.
+
+| Design | Face | Reverse |
+| --- | --- | --- |
+| Classic braids and sun | [Frame](frame.png) | [Back](back.png) |
+| Runes and longships | [Frame](runic/frame.png) | [Back](runic/back.png) |
+
+Use the PNGs at 750 × 1050 pixels. The matching SVGs are available for a vector editor.
+
+- [Pips](pips/) are the little suit symbols. S and C are black spades and clubs. H and D are deep red hearts and diamonds.
+- [Type](type/) holds every rank, including a single picture for 10, and the letters for JOKER. The white shape shows where ink goes. Use it as a mask on a black or red layer, or invert it and remove the white background.
+
+Follow [assemble-card](../skills/assemble-card/SKILL.md) for size, position and rotation.

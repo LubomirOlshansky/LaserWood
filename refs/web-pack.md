@@ -1,4 +1,4 @@
-# Web research pack for Astra (gathered by Claude 13 Dec 2026; Codex sandbox has no web)
+# LaserWoodUA research notes, gathered by Claude on 13 December 2026
 
 ## LaserWoodUA (Vladik)
 - Etsy shop LaserWoodUA, Rivne, Ukraine. 583 listings, ~7,918 sales, 4.9 from ~2,552 reviews, Star Seller, on Etsy since 2017.

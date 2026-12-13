@@ -1,11 +1,27 @@
 # Start a deck
 
-Use when a new theme or a new edition needs its own source of truth.
+**When to use** — Vladik has a new theme or wants a separate edition.
 
-**Hard rules** Give it a fresh lowercase hyphenated name. Never overwrite a previous deck or copy its verdicts. Keep 17 briefs, two inks and one shared Joker. Document any deliberate style exception.
+**Hard rules** — Give it a fresh folder. Keep earlier decks intact. Use original art, black and deep red on white, one matching pair of [locked parts](../../locked/README.md) and one Joker drawing for both copies.
 
-1. Decide who receives the box, which motif belongs on the lid and how the four houses differ. Choose a hair silhouette, prop and brooch for each court. Read the reference and section 5 for ace emblems.
-2. Create decks/NAME/figures and copy just the structure of decks/celtic-court/deck.json. Set name, theme, palette and figures. Use rank then suit, J Q K A times S H D C, and JOKER. Each entry needs brief, status pending and tries 0. Write one visually testable sentence per brief. Omit design for the classic masters or set it to "runic" for the runic frame and longship back. Start a fresh prompts.json with an empty JSON object. Preserve the palette or update the studio masters deliberately.
-3. Start a LOG.md section, run the check below and run make-card for one court and one ace. Compare at print size before extending the series. Resume pending IDs in file order.
+## Steps
 
-**Check** Run `python3 tools/build.py --deck NAME --check`. Expect 17 distinct IDs, no missing briefs and an accurate pending list. A full build requires all 17 acceptances.
+1. Ask who the gift is for, what belongs on the lid and what should distinguish the four suits. Offer two visual directions if Vladik is unsure. Agree on one sentence for the theme and choose classic braids or runes.
+2. Create a folder such as decks/forest-tales/ with figures/, preview/ and finished/ inside. Add a short README.md for the cast and contents. Make four folders inside finished/ as needed — 1-Print, 2-Laser, 3-Cards-PNG and 4-Etsy-images. Start prompts.json as an empty object `{}`.
+3. Use the [Celtic record](../../decks/celtic-court/deck.json) as a pattern for deck.json. Keep the palette. Replace the name with the folder name, write the theme and concept, and set design to classic or runic. Record agreed exceptions as in the [Norse record](../../decks/norse-sagas/deck.json). Leave engraving settings until a test.
+4. Replace every brief. Start every entry in figures with status **pending** and tries **0**. Write one sentence that someone can check by eye. For example, “The queen wears a fern circlet and holds a pine cone on the viewer’s left.” Vary silhouette, clasp and prop. Give each ace its suit outline, emblem and head count.
+
+| Suit | Jack | Queen | King | Ace |
+| --- | --- | --- | --- | --- |
+| Spades | JS | QS | KS | AS |
+| Hearts | JH | QH | KH | AH |
+| Diamonds | JD | QD | KD | AD |
+| Clubs | JC | QC | KC | AC |
+
+Add **JOKER** as the seventeenth ID. Leave space to its upper left for the spade.
+
+## Gate
+
+Confirm 12 distinct courts, four aces and one Joker with Vladik. Check that no old approvals or prompts slipped in. Use [make-figure](../make-figure/SKILL.md) and [assemble-card](../assemble-card/SKILL.md) for one court and one ace. Extend the deck only after Vladik approves both proofs together.
+
+**Log** — Start a deck section in [LOG.md](../../LOG.md). Record the audience, theme, frame and back, lid, exceptions and first two IDs. Add Vladik’s decision when he sees the pair.

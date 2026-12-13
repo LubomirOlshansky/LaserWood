@@ -1,10 +1,12 @@
 # Getting LaserWoodUA’s first decks into buyers’ hands
 
+[Printable marketing plan](docs/Marketing-plan.pdf)
+
 Start on Etsy with a small physical proof of each design and a matching engraved box. Use the shop’s existing box traffic to test whether buyers want a playable gift. Keep the first production run small enough to pack in one workshop week.
 
 ## What we know about promotion
 
-This is a snapshot from [Claude’s shop research, 13 December 2026](../refs/web-pack.md), with [earlier deck comparisons](research.md). There was no access to private shop statistics, ad bills or search terms.
+This is a snapshot from [Claude’s shop research, 13 December 2026](refs/web-pack.md), with [earlier deck comparisons](#earlier-deck-comparisons). There was no access to private shop statistics, ad bills or search terms.
 
 | Channel | Observed | Working assumption and check |
 | --- | --- | --- |
@@ -30,7 +32,7 @@ The box motifs give the decks a familiar starting point. Public listings alone c
 | Cards alone | Celtic Court playing cards, 54 poker-size cards with knotwork aces | Show a red ace and a hand with courts and number cards. |
 | Gift set | Celtic Court playing cards with engraved wooden box, Celtic knot gift set | Match the compass spade to the engraved lid. |
 
-Publish only with Vladik’s approval after a physical proof. Show a close-up of a face, the reverse, the closed box and a ruler. State “52 playing cards and two Jokers, 63.5 × 88.9 mm each” after measuring. Include the actual stock, finish and packed contents. Offer initials inside the lid only after testing space, spelling approval and extra labour. Clearly disclose AI-assisted illustrations, the maker’s own work and any production partner. Use the [listing checklist](../skills/etsy-listing/SKILL.md). Keep printable files in a separate offer with usage terms if tested later.
+Only Vladik publishes, after a physical proof. Show a close-up of a face, the reverse, the closed box and a ruler. State “52 playing cards and two Jokers, 63.5 × 88.9 mm each” after measuring. Include the actual stock, finish and packed contents. Offer initials inside the lid only after testing space, spelling approval and extra labour. Clearly disclose AI-assisted illustrations, the maker’s own work and any production partner. Use the [listing checklist](skills/etsy-listing/SKILL.md). Keep printable files in a separate offer with usage terms if tested later.
 
 **Choose the printer with a sample order.** Get a print-on-demand quote for a single deck and a short batch. Ask for their template, bleed, card order, colour and back requirements. Use single card files adapted to that template. Order a sample to the workshop so the deck and box can ship together. Compare it with an in-house proof for alignment, opacity, colour rub, shuffle feel, cut consistency, thickness and landed cost per usable deck. Include failed sheets, cutting and packing minutes. Pick the route that meets quality and dispatch time at a positive margin. Measure the finished stack before cutting a recess.
 
@@ -49,9 +51,16 @@ Start with one proven box and the stronger boxed deck after it gets buyer intere
 | --- | --- | --- | --- |
 | 1 | Save the baseline. Correct eBay spelling and improve five Etsy box listings. Order sample decks and cost both routes. | Check existing handles. Prepare boards for engraved gifts and playing cards. | Pick a lead motif by orders and margin. |
 | 2 | Check proofs, measure stacks and test lid artwork on scrap. Photograph each approved offer. Delay launch if samples are late. | Film two vertical 15-second clips. Show the finished lid first, a short view of engraving through the normal viewing window during a maker-run job, then the matching ace and box closing. For the second, show blank wood, finished detail and a shuffle. | Check that a phone thumbnail shows exactly what arrives. |
-| 3 | With approval, launch the two offers for each ready theme. Add relevant shop links. Start the capped test when ready. | Add a short process clip to the listing. Post a captioned version on Instagram Reels or TikTok. Pin three vertical 2:3 photos to Pinterest, each linked directly to the correct offer. | Compare clicks on the fan, lid and open-set views. Check spend. |
+| 3 | Vladik launches the two offers for each ready theme. Add relevant shop links. Start the capped test when ready. | Add a short process clip to the listing. Post a captioned version on Instagram Reels or TikTok. Pin three vertical 2:3 photos to Pinterest, each linked directly to the correct offer. | Compare clicks on the fan, lid and open-set views. Check spend. |
 | 4 | Review the offer split, customer questions, dispatch times and rejects. Change one weak first photo or first paragraph. | Pin three fresh details, including “From Vegvisir ace to engraved lid”. Reuse the better clip with a new opening shot. Share process in an appropriate Facebook craft group only if allowed. | Keep, pause or retest by margin and workload. Complete the full ad review when 14 days have elapsed. |
 
 Each Friday record visits by source, impressions, clicks, favourites, orders, revenue, ad spend, costs and minutes per order for each offer. Calculate click rate (clicks ÷ impressions), conversion (orders ÷ visits), boxed share (sets ÷ physical deck orders), contribution after ads and contribution per workshop hour. Leave ratios blank when the denominator is zero. Compare Pinterest saves **and outbound clicks**, video completions, shop visits and actual orders. Treat unmatched social orders as unknown.
 
 **Kickstarter can wait.** Consider it for a collector edition once repeat sales and a consent-based interest list support a larger run. Get current written minimums and quotes, test packing and postage by destination, then cost fees, replacements and contingency into the funding goal. Compare single, pair and collector-box tiers. Skip the campaign if realistic pledges cannot fund the minimum. The vendor estimates in the pack are leads for quotes, not a forecast.
+
+## Earlier deck comparisons
+
+The workshop already pairs [leather journals with wooden cases](https://www.etsy.com/listing/1396656130/viking-valknut-themed-handmade-craft) and sells [book-shaped boxes](https://www.etsy.com/listing/1082591985/celtic-tree-wooden-jewelry-box-book). Try a club with three triskeles alongside the Triskel gift set or the compass spade alongside the Vegvisir calendar.
+
+- A [CelticCoire deck](https://www.etsy.com/listing/1356043762/luxury-celtic-poker-deck-celtic-knot) offered 54 cards with Irish characters for US$22.25. A collector described receiving it for Christmas. Show a playable hand as well as the illustrated courts.
+- The [Viking sample](https://www.etsy.com/market/viking_playing_cards) included themed decks at $17.95 and $28.47, a personalised box with cards at $39.66 and a digital set at $3. These asking prices tell us little about sales or margin. Test packaging and personalisation before competing on download price.

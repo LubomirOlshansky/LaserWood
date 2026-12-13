@@ -22,13 +22,13 @@
 | celtic-court | KC | 1 | Pass | Oak leaves, braided beard and raised horn. Four fingers plus opposing thumb, woven horn band. |
 | celtic-court | JOKER | 1 | Pass | Bells, sun disc, beast staff on right. Four curled fingers, thumb behind staff. Hood weave clear. |
 | celtic-court | AD | 2 | Pass | All four heads now project. Simpler continuous ribbons around the square centre seal, full tips visible. |
-| celtic-court | QS | 2 | Pass | Reopened after print-size review. Opened dense cloak hatching at waist, preserved raven, pointed circlet, woven cuff and four fingers plus thumb. Prior source in history/QS-1.png. |
+| celtic-court | QS | 2 | Pass | Reopened after print-size review. Opened dense cloak hatching at waist, preserved raven, pointed circlet, woven cuff and four fingers plus thumb. This replaces try 1. |
 
 ## Composition proof
 
 The original half-card paste covered the top-left braid on the spade courts. Starting portraits at or below y = 127 restored the band. Moving the Joker braid below the last letter removed an index overlap. These were shared layout fixes and used no generation attempts.
 
-On the second review, the Celtic queen of spades needed a cloak edit. Average ink coverage in the centre 400 pixels of the last 40 portrait rows dropped from 59% to 25% after the edit and baseline trim. The common crop now removes solid bottom rules before rotation. On JH the last visible row went from 82% ink to 34%. Inspected all 12 courts and both copies of the Joker. The original index and braid placements were clear.
+On the second review, the Celtic queen of spades needed a cloak edit. Average ink coverage in the centre 400 pixels of the last 40 portrait rows dropped from 59% to 25% after the edit and baseline trim. We trimmed solid bottom rules before rotation. On JH the last visible row went from 82% ink to 34%. Inspected all 12 courts and both copies of the Joker. The original index and braid placements were clear.
 
 ## Norse Sagas
 
