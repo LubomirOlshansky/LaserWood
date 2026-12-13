@@ -1,0 +1,1 @@
+The SVG and PNG masters come from frame.py and pips.py. The index masks in type/ are fixed raster impressions of DejaVu Serif Bold at 300 px cropped to their ink bounds. No system font is needed for a build.

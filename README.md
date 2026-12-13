@@ -1,85 +1,36 @@
 # Deck Studio
 
-Consistent AI-made playing-card decks for **LaserWoodUA**, a Ukrainian maker of laser-engraved
-wooden boxes and leather notebooks in a Norse and Celtic style. The point is to get a whole deck
-out of AI **without 20–30 tries per card** and **without re-explaining frames and colours** in
-every chat.
+Vladik's LaserWoodUA workshop can build a poker deck and matching engraving from 17 original illustrations. Code draws the repeated parts. The brief, attempts and accepted artwork travel with the project across chats.
 
-## The idea in one line
+## Rebuild Celtic Court
 
-**Code draws everything that repeats. AI draws only what is new. Files remember everything.**
-
-| Part of a card | Made by | Why |
-| --- | --- | --- |
-| Card size, frame, knotwork border, corner indices | code (`tools/`) | identical on every card, zero tries |
-| Number cards 2–10 (pip layout) | code | standard layouts, only the pip art differs |
-| Double-ended court cards (mirror) | code | AI draws the top half once, code mirrors it |
-| Court figures (J, Q, K × 4), 4 ace centres, Joker | AI (Codex Astra 6.3 image generation) | the only creative part, 17 images per deck |
-| Print sheets with cut marks, laser SVGs | code | ready for the printer, plotter and laser |
-
-So a deck is **17 AI images**, not 54. Each one is checked against a fixed checklist before it
-is accepted.
-
-## Folder layout
-
-```
-STYLE_BIBLE.md            the design rules every card follows (read this first)
-decks/<deck>/deck.json    one deck: theme, palette, the 17 figure briefs, status per card
-decks/<deck>/figures/     accepted AI figures (top halves, transparent PNG)
-decks/<deck>/cards/       finished cards, 750×1050 px at 300 dpi (2.5×3.5 in)
-locked/                   approved master frame, card back, suit pips, index font
-refs/approved/            accepted cards: the style reference for every new one
-refs/rejected/            a few bad results, with why, so the AI sees what to avoid
-skills/make-card/SKILL.md the recipe: prompt template, checklist, how to log
-tools/                    scripts: frame, pips, compose, mirror, sheets, vectorize
-LOG.md                    one line per AI image: card, tries, verdict, what fixed it
-out/                      build output (gitignored): print PDFs, laser SVGs, previews
-```
-
-## The loop (one gate)
-
-1. **Brief.** Pick the next card in `deck.json`. The skill builds the prompt from the style
-   bible, the deck theme and that card's brief.
-2. **Generate 2–4 versions** of the top half only, with the master frame and 2 accepted cards
-   attached as references.
-3. **Gate: checklist.** Line art only; palette correct; face and hands clean (count fingers);
-   ornaments match the bible; nothing crosses the frame; no stray text or letters.
-   Fail means: name exactly what is wrong, fix the prompt, try again. Max 6 tries, then the
-   card is parked with a note.
-4. **Fix by editing** small flaws (inpaint or vector clean-up) instead of regenerating.
-5. **Compose** with `tools/compose.py`: frame + figure + mirror + indices.
-6. **Log** the line in `LOG.md`. A mistake seen three times becomes a rule in the style bible.
-
-## Outputs
-
-- `out/<deck>/cards/*.png`: every card at 300 dpi.
-- `out/<deck>/print-sheets.pdf`: A4/A3 sheets with crop and registration marks for the cutter.
-- `out/<deck>/laser/*.svg`: clean single-colour vectors (potrace) of the figures and aces,
-  for engraving.
-- `out/<deck>/box-lid.svg`: an engraving for a matching wooden deck box, in the shop's style.
-- `out/<deck>/contact-sheet.png`: the whole deck on one image, for Etsy and for review.
-
-## Decks in this repo
-
-| Deck | Theme | State |
-| --- | --- | --- |
-| `celtic-court` | Celtic court: knotwork frames, warriors, queens, a jester. Continues the existing deck style | planned |
-| `norse-sagas` | Norse sagas: Odin, Freya, Thor as kings and queens, Loki as the Joker, runes and Yggdrasil in the aces. Matches the shop's best sellers | planned |
-
-## How to run it
-
-The work is done by **OpenAI Codex with GPT-6.3 Astra** (code and image generation), steered
-by the files above. Any AI that can read this folder can continue: Claude Code, Codex, or a
-chat with the style bible and skill pasted in.
+Run from the repository root with Python 3.10 or later, Pillow 10 or later and NumPy. No model, network, tracing service or system font is needed to rebuild.
 
 ```sh
-python3 tools/build.py --deck=celtic-court      # frame, pips, compose, sheets, previews
-python3 tools/vectorize.py --deck=celtic-court  # laser SVGs
+python3 -m pip install Pillow numpy
+python3 tools/build.py --deck=celtic-court --check
+python3 tools/build.py --deck=celtic-court
+python3 -m unittest discover -s tests
 ```
 
-## Rules
+The first command after installation reports pending or missing sources. The full build waits for all 17 approvals, then regenerates the masters, cards, sheets, vectors, mockup and seven preview files. [See the whole deck](decks/celtic-court/preview/contact-sheet.png).
 
-- Original art only. Designs are inspired by Celtic and Norse tradition, never copied from
-  existing commercial decks.
-- No real people's likeness.
-- Every accepted image is logged; nothing enters `refs/approved/` without passing the gate.
+| Location | What to use |
+| --- | --- |
+| [STYLE_BIBLE.md](STYLE_BIBLE.md) and [sheet](refs/source/vladik-sheet-photo.jpg) | Visual contract and acceptance checklist |
+| [Workflow](docs/WORKFLOW.md) and [research](docs/research.md) | Free-chat starter, handoff, shop and product notes |
+| skills/ | Recipes for new-deck, make-card, print-and-cut, vectorize-for-laser and etsy-listing |
+| decks/celtic-court/ | deck.json, prompts.json, white-ground PNG originals in figures/ and passed examples in preview/ |
+| [LOG.md](LOG.md) | One decision per generated candidate, four tries maximum per ID |
+| locked/ | Frame and back masters, suit contours and serif index masks |
+| out/celtic-court/cards/ | 52 faces plus JOKER1 and JOKER2, 750 × 1050 at 300 dpi |
+| out/celtic-court/ | contact-sheet.png, fan.png mockup, back.png, print-sheets.pdf, backs.pdf and cut.svg for A4, plus -A3 variants and cut-A3-last.svg |
+| out/celtic-court/laser/ | 17 one-colour filled SVG masks. The matching spade lid is one level up in box-lid.svg |
+
+The PDFs place trim-size faces on white paper with 3 mm of white bleed per side and vector marks. Print at actual size. Pair fronts and backs by page number, long-edge duplex. Check a physical proof and test the engraving on scrap. The SVGs trace pixel boundaries and include fine details. Never use the engraving paths as cut lines.
+
+## Make a change
+
+- For one proof use `python3 tools/compose.py --deck celtic-court --card QS`. For engraving alone use `python3 tools/vectorize.py --deck celtic-court`.
+- Read the [make-card skill](skills/make-card/SKILL.md) before replacing any artwork. Use original designs and fictional faces. Log every attempt. Leave the photograph and accepted originals intact.
+- To start Norse Sagas or another theme follow [new-deck](skills/new-deck/SKILL.md). Keep machine outputs under ignored out/ and the portable source files under decks/.

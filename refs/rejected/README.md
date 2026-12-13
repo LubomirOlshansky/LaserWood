@@ -1,0 +1,1 @@
+The first diamond ace placed all four serpent heads inside the keyline and split the white strands at the joins. See AD and AD-2 in the Celtic Court prompts file. Check the outer silhouette and both sides of the central seal on a retry.
