@@ -52,3 +52,7 @@ On the second review, the Celtic queen of spades needed a cloak edit. Average in
 | norse-sagas | AC | 1 | Reject | Tree and dragons read, but pointed summit makes this a spade beside club indices. Replace outline with three circular lobes using the approved Celtic club for shape. |
 | norse-sagas | AC | 2 | Pass | Three circular lobes now match the index. Yggdrasil canopy and woven roots legible between two projecting heads. Clear rails. |
 | norse-sagas | JOKER | 1 | Pass | Loki in a bell hood, spiral clasp and compass. Four fingers, thumb hidden by the right-hand staff. Hood braid clear, single spade opposite. |
+
+## Studio guides
+
+Restored the [English](HOW-TO-USE.md) and [Ukrainian](HOW-TO-USE.uk.md) guides at the top level and linked both from README. They use the saved files and six skills. No card attempts, approvals or workshop tests changed. Next time, open the chosen deck’s finished files for a proof or start a new theme with new-deck.

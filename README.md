@@ -4,6 +4,8 @@ Vladik’s workshop makes a 54-card deck and a matching engraved lid from 17 ori
 
 ## How to start
 
+[How to use Deck Studio](HOW-TO-USE.md) · [Як користуватися Deck Studio](HOW-TO-USE.uk.md)
+
 Open this folder in your AI and say “Read README and follow skills/.”
 
 For the AI, read the [house rules](AGENTS.md), [style bible](STYLE_BIBLE.md) and [workflow](WORKFLOW.md) before starting.
