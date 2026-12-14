@@ -1,0 +1,234 @@
+{
+  "short": {
+    "shots": [
+      {
+        "start_s": 0,
+        "end_s": 1.8,
+        "scene": "laser"
+      },
+      {
+        "start_s": 1.8,
+        "end_s": 3.8,
+        "scene": "tree"
+      },
+      {
+        "start_s": 3.8,
+        "end_s": 6.9,
+        "scene": "secret"
+      },
+      {
+        "start_s": 6.9,
+        "end_s": 11.3,
+        "scene": "name"
+      },
+      {
+        "start_s": 11.3,
+        "end_s": 15,
+        "scene": "end"
+      }
+    ],
+    "captions": [
+      {
+        "file": "vo_s01.mp3",
+        "start_s": 0.15,
+        "end_s": 3.27,
+        "text": "What if their gift could keep a secret?"
+      },
+      {
+        "file": "vo_s02.mp3",
+        "start_s": 3.88,
+        "end_s": 6.14,
+        "text": "Slide the back."
+      },
+      {
+        "file": "vo_s03.mp3",
+        "start_s": 7.25,
+        "end_s": 10.54,
+        "text": "Engrave their name in any language."
+      },
+      {
+        "file": "vo_s04.mp3",
+        "start_s": 11.38,
+        "end_s": 15,
+        "text": "Find us on Etsy: LaserWoodUA"
+      }
+    ]
+  },
+  "long": {
+    "shots": [
+      {
+        "start_s": 0,
+        "end_s": 2.3,
+        "scene": "laser"
+      },
+      {
+        "start_s": 2.3,
+        "end_s": 5.3,
+        "scene": "tree"
+      },
+      {
+        "start_s": 5.3,
+        "end_s": 9.6,
+        "scene": "studio"
+      },
+      {
+        "start_s": 9.6,
+        "end_s": 13.2,
+        "scene": "engrave"
+      },
+      {
+        "start_s": 13.2,
+        "end_s": 16.6,
+        "scene": "finish"
+      },
+      {
+        "start_s": 16.6,
+        "end_s": 21.7,
+        "scene": "book"
+      },
+      {
+        "start_s": 21.7,
+        "end_s": 23.7,
+        "scene": "tree"
+      },
+      {
+        "start_s": 23.7,
+        "end_s": 26.8,
+        "scene": "secret"
+      },
+      {
+        "start_s": 26.8,
+        "end_s": 30.4,
+        "scene": "journal"
+      },
+      {
+        "start_s": 30.4,
+        "end_s": 34,
+        "scene": "calendar"
+      },
+      {
+        "start_s": 34,
+        "end_s": 37,
+        "scene": "fan"
+      },
+      {
+        "start_s": 37,
+        "end_s": 39.8,
+        "scene": "detail"
+      },
+      {
+        "start_s": 39.8,
+        "end_s": 43.6,
+        "scene": "name"
+      },
+      {
+        "start_s": 43.6,
+        "end_s": 48.3,
+        "scene": "proof"
+      },
+      {
+        "start_s": 48.3,
+        "end_s": 52,
+        "scene": "end"
+      }
+    ],
+    "captions": [
+      {
+        "file": "vo_l01.mp3",
+        "start_s": 0.22,
+        "end_s": 2.24,
+        "text": "What do you give someone"
+      },
+      {
+        "file": "vo_l02.mp3",
+        "start_s": 2.42,
+        "end_s": 4.91,
+        "text": "who keeps every letter?"
+      },
+      {
+        "file": "vo_l03.mp3",
+        "start_s": 5.6,
+        "end_s": 9.21,
+        "text": "In our family workshop in Rivne, Ukraine,"
+      },
+      {
+        "file": "vo_l04.mp3",
+        "start_s": 9.88,
+        "end_s": 12.89,
+        "text": "we trace each rune with a laser,"
+      },
+      {
+        "file": "vo_l05.mp3",
+        "start_s": 13.44,
+        "end_s": 16.05,
+        "text": "then finish the wood by hand."
+      },
+      {
+        "file": "vo_l06.mp3",
+        "start_s": 17.41,
+        "end_s": 20.95,
+        "text": "A book opens into a keepsake box."
+      },
+      {
+        "file": "vo_l07.mp3",
+        "start_s": 21.84,
+        "end_s": 26.23,
+        "text": "Behind the Tree of Life, a secret compartment."
+      },
+      {
+        "file": "vo_l08.mp3",
+        "start_s": 27.08,
+        "end_s": 30.05,
+        "text": "For the writer, a leather notebook."
+      },
+      {
+        "file": "vo_l09.mp3",
+        "start_s": 30.62,
+        "end_s": 33.91,
+        "text": "A calendar to keep, year after year."
+      },
+      {
+        "file": "vo_l10.mp3",
+        "start_s": 34.24,
+        "end_s": 36.84,
+        "text": "And for game night, cards."
+      },
+      {
+        "file": "vo_l11.mp3",
+        "start_s": 37.18,
+        "end_s": 39.58,
+        "text": "Choose a symbol they love."
+      },
+      {
+        "file": "vo_l12.mp3",
+        "start_s": 40.14,
+        "end_s": 43.04,
+        "text": "Add their name in any language."
+      },
+      {
+        "file": "vo_l13.mp3",
+        "start_s": 44.02,
+        "end_s": 47.84,
+        "text": "Handmade in Rivne since 2017."
+      },
+      {
+        "file": "vo_l14.mp3",
+        "start_s": 48.42,
+        "end_s": 52,
+        "text": "Find us on Etsy: LaserWoodUA"
+      }
+    ],
+    "supers": [
+      {
+        "start_s": 43.6,
+        "end_s": 48.3,
+        "text": "Etsy Star Seller / 4.9 average / About 7,900 sales"
+      },
+      {
+        "start_s": 34,
+        "end_s": 37,
+        "text": "Deck preview"
+      }
+    ]
+  }
+}
