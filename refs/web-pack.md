@@ -1,6 +1,6 @@
 # LaserWoodUA research notes, gathered by Claude on 13 December 2026
 
-## LaserWoodUA (Vladik)
+## LaserWoodUA
 - Etsy shop LaserWoodUA, Rivne, Ukraine. 583 listings, ~7,918 sales, 4.9 from ~2,552 reviews, Star Seller, on Etsy since 2017.
   Categories: handmade notebooks 273 (leather/suede notebooks in wooden boxes), boxes and caskets 270 (jewellery boxes,
   hidden compartments), wooden games/toys 20 (e.g. "Fjord Capture" slingpuck), piggy banks 13, knitted dolls 5.

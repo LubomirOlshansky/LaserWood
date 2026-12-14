@@ -11,7 +11,7 @@ A woodland household framed by braids, with a sun on the back. The same bell-hoo
 | Diamonds | Archer | Drinking horn | Sword | Square knot |
 | Clubs | Spear bearer | Flax distaff | Oak crown | Three triskeles |
 
-The 17 original drawings are in [figures/](figures/). Check the [proofs](preview/) against the [workshop sheet](../../refs/source/vladik-sheet-photo.jpg).
+The 17 original drawings are in [figures/](figures/). Check the [proofs](preview/) against the [workshop sheet](../../refs/source/workshop-sheet-photo.jpg).
 
 ## Inside finished/
 

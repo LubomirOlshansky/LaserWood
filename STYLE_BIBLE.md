@@ -1,7 +1,7 @@
 # Style bible
 
-Studied from Vladik's [printed Celtic deck](refs/source/vladik-sheet-photo.jpg) and his shop LaserWoodUA
-(Norse and Celtic laser-engraved woodwork). Every card in every deck follows these rules unless a
+These rules draw on the workshop’s [printed Celtic deck](refs/source/workshop-sheet-photo.jpg) and the LaserWoodUA shop’s
+Norse and Celtic laser-engraved woodwork. Every card in every deck follows these rules unless a
 deck's `deck.json` overrides one on purpose.
 
 ## 1. Card and print

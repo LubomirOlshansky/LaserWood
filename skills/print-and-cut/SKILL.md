@@ -1,8 +1,8 @@
 # Print and cut
 
-**When to use** — Vladik has approved the 54 faces and common back. For either example deck, open finished/1-Print/ and go straight to the sheet test.
+**When to use** — The maker has approved the 54 faces and common back. For either example deck, open finished/1-Print/ and go straight to the sheet test.
 
-**Hard rules** — Vladik operates the printer and cutter. Use white card stock, portrait sheets, 300 dpi and actual size (100%). Turn off “fit to page”. Each card trims to 63.5 × 88.9 mm with 3 mm white bleed on every side.
+**Hard rules** — The maker operates the printer and cutter. Use white card stock, portrait sheets, 300 dpi and actual size (100%). Turn off “fit to page”. Each card trims to 63.5 × 88.9 mm with 3 mm white bleed on every side.
 
 ## Choose a matching set
 
@@ -20,8 +20,8 @@
 
 ## Sheet test and gate
 
-1. Have Vladik print page 1 of each matching PDF on opposite sides, flipping on the long edge. Measure between trim marks and hold the sheet to light. Correct offsets and repeat if backs drift. If marks clip, use larger stock without scaling. Pair remaining pages by number only after a pass.
+1. Have the maker print page 1 of each matching PDF on opposite sides, flipping on the long edge. Measure between trim marks and hold the sheet to light. Correct offsets and repeat if backs drift. If marks clip, use larger stock without scaling. Pair remaining pages by number only after a pass.
 2. For hand trimming, follow the short crop marks and preserve guides until the last cuts. For a plotter, import the guide in mm, align all four cross centres and check any required machine marks. Disable the black registration group. Only the red trim rectangles should cut. Verify one cut sheet before the rest.
 3. Count 13 ranks per suit and two Jokers. Fan both ways. Check identical backs, corners, opacity, edge consistency and shuffle feel. Measure the stack before sizing a box.
 
-**Log** — Record paper, PDF pair, actual trim, alignment correction, cut result, stack thickness and Vladik’s decision in LOG.md. Leave unchecked results pending.
+**Log** — Record paper, PDF pair, actual trim, alignment correction, cut result, stack thickness and the maker’s decision in LOG.md. Leave unchecked results pending.

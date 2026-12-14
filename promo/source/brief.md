@@ -3,7 +3,7 @@
 You are director, writer, Blender artist, editor and harshest critic. Work dir: /home/user/lw (write everything there; read ref/DOSSIER.md first, then research with --search: the shop on Etsy/eBay, competitor and top-performing Etsy/Meta/TikTok ads for engraved wooden gifts, what makes handmade-product ads convert).
 
 ## What F asked (translated)
-Make promo videos for his brother Vladik's shop, to run as paid ads: one SHORT and one LONGER, high quality, English. Study everything the shop makes and sells first. Blender visuals; voice-over and music come from the producer (ElevenLabs).
+Make promo videos for his brother's shop, to run as paid ads: one SHORT and one LONGER, high quality, English. Study everything the shop makes and sells first. Blender visuals; voice-over and music come from the producer (ElevenLabs).
 Unlike our earlier "slop" parodies this must look PREMIUM, tactile, warm, cinematic product CGI: macro shots of laser beam burning runes into alder wood, sparks and smoke curls, book-shaped Mjolnir casket opening, Tree of Life box with secret compartment, leather notebook, poker deck fanning out, Viking compass calendar, wood grain, candle/forge-lit Nordic mood with Celtic knotwork. Authentic craft story: made by hand in Rivne, Ukraine, since 2017, Etsy Star Seller, 4.9 average (real, owner-stated), ~7,900 sales. Personalization (names, any language). Gift angle.
 
 ## Deliverables

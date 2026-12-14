@@ -1,4 +1,4 @@
-# Deck Studio for Vladik
+# Deck Studio
 
 [Українською](HOW-TO-USE.uk.md) · See all 54 cards in [Celtic Court](decks/celtic-court/preview/contact-sheet.png) or [Norse Sagas](decks/norse-sagas/preview/contact-sheet.png).
 
@@ -46,7 +46,7 @@ Only you operate machines, place orders, spend money or publish a listing.
 ## Make one drawing in a free chat without folder access
 
 1. Open the [starter pack in WORKFLOW.md](WORKFLOW.md#starter-pack-for-a-free-chat). Paste the whole quoted message beginning “Help me make”. Fill in the theme, stage or card ID, brief, try number and last fix. For a new idea, start with [new-deck](skills/new-deck/SKILL.md) and attach the [example record](decks/celtic-court/deck.json). After choosing the cast, save the new records in your own deck folder with `figures/`, `preview/` and `finished/` inside.
-2. Attach the [style bible](STYLE_BIBLE.md), the skill for this step, the [workshop photo](refs/source/vladik-sheet-photo.jpg), your [classic](locked/frame.png) or [runic](locked/runic/frame.png) frame and **two approved cards**. Start with the [Celtic king](decks/celtic-court/preview/KS.png) and [Norse ace](decks/norse-sagas/preview/AS.png). Switch to your own pair once approved. If uploads are limited, paste the text and attach the pictures.
+2. Attach the [style bible](STYLE_BIBLE.md), the skill for this step, the [workshop photo](refs/source/workshop-sheet-photo.jpg), your [classic](locked/frame.png) or [runic](locked/runic/frame.png) frame and **two approved cards**. Start with the [Celtic king](decks/celtic-court/preview/KS.png) and [Norse ace](decks/norse-sagas/preview/AS.png). Switch to your own pair once approved. If uploads are limited, paste the text and attach the pictures.
 3. For a drawing, paste the [make-figure prompt template](skills/make-figure/SKILL.md#prompt-template). Fill in one brief and the matching composition from just below it. On a retry specify one change. Leave the frame, letters, corner symbols and rotation for the editor. A text-only chat can fill out the prompt for an image tool. Bring the PNG back for review and count it once.
 4. Save the PNG beside `deck.json`, for example `QS-2.png` for try 2. Keep it and its test layout outside `figures/` and `preview/`. Inspect the original at 100% and try it in the frame at printed size. If the chat cannot assemble it, use the steps below and send the proof back.
 

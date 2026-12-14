@@ -6,8 +6,8 @@
 
 ## Steps
 
-1. Read the brief and tries in deck.json, previous prompts and the last [log](../../LOG.md) row for this ID. Skip parked IDs. Open the [sheet](../../refs/source/vladik-sheet-photo.jpg), the chosen frame and one recent approved example. For aces prefer the same suit. Use them for line weight and clearance only.
-2. Fill in the prompt below, choosing one composition. Apply the deck’s exceptions. If the chat cannot draw, give Vladik the filled prompt for an image tool. Count the attempt when an image comes back.
+1. Read the brief and tries in deck.json, previous prompts and the last [log](../../LOG.md) row for this ID. Skip parked IDs. Open the [sheet](../../refs/source/workshop-sheet-photo.jpg), the chosen frame and one recent approved example. For aces prefer the same suit. Use them for line weight and clearance only.
+2. Fill in the prompt below, choosing one composition. Apply the deck’s exceptions. If the chat cannot draw, give the maker the filled prompt for an image tool. Count the attempt when an image comes back.
 3. Save the candidate beside deck.json with its ID and try number. Inspect at full size, then use a temporary [card layout](../assemble-card/SKILL.md) at actual size to check fit. Keep that proof separate until the drawing passes.
 
 ## Prompt template
@@ -31,5 +31,5 @@
 Save the exact prompt in prompts.json under the ID, then ID-2, ID-3 or ID-4. Update tries in deck.json and append **deck | ID | try | verdict | observation and fix** to LOG.md immediately. If a check is missing, keep the status pending and log “awaiting proof”. Review that same try and update its verdict before generating again.
 
 - **All six pass** — Mark **accepted**, save the original as figures/ID.png and make the framed proof. Only approved proofs become references.
-- **Miss** — Keep **pending**. Name the failed check and change only that part. For example, “Keep the tree, round the pointed top into a third club lobe.” See [Norse AC](../../decks/norse-sagas/prompts.json). At four misses mark **parked** and move on. Show Vladik the unresolved brief before revisiting it.
+- **Miss** — Keep **pending**. Name the failed check and change only that part. For example, “Keep the tree, round the pointed top into a third club lobe.” See [Norse AC](../../decks/norse-sagas/prompts.json). At four misses mark **parked** and move on. Show the maker the unresolved brief before revisiting it.
 - **Later proof fails** — Fix layout without spending a try. For a drawing fault, set aside the superseded art and proof, reopen as pending and keep the count. If all four tries are spent, park it. Add a lesson to the style bible if the same fault appears on three cards.

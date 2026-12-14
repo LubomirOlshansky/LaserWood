@@ -6,8 +6,8 @@
 
 ## Choose who assembles
 
-- **AI with an image editor** — Import the actual frame, artwork, lettering and suit files as layers. Use the measurements below, export a PNG and reopen it beside a [finished example](../../decks/celtic-court/finished/3-Cards-PNG/). If the tool can only generate pictures, give Vladik the files and guide him through the next route.
-- **Vladik in Photopea or Canva** — Make a custom 750 × 1050 px page. Place the frame edge to edge and lock it. Add guides through the middle in both directions. Import each part, resize, group and duplicate as described below. Save an editable copy, then duplicate the page for the next rank. In Canva, prepare transparent letters in Photopea first if needed.
+- **AI with an image editor** — Import the actual frame, artwork, lettering and suit files as layers. Use the measurements below, export a PNG and reopen it beside a [finished example](../../decks/celtic-court/finished/3-Cards-PNG/). If the tool can only generate pictures, give the maker the files and guide them through the next route.
+- **The maker in Photopea or Canva** — Make a custom 750 × 1050 px page. Place the frame edge to edge and lock it. Add guides through the middle in both directions. Import each part, resize, group and duplicate as described below. Save an editable copy, then duplicate the page for the next rank. In Canva, prepare transparent letters in Photopea first if needed.
 
 ## Place the parts
 
@@ -37,8 +37,8 @@ For the same locked design, reuse the matching 2–10 PNGs from [Celtic](../../d
 
 ## Gate
 
-Inspect at 100% and at 63.5 × 88.9 mm. Turn the proof both ways. Check suit, colour, readable corners, clear bands, open hatching and the waist join. Save passed proofs in preview/. Show the first court and ace together to Vladik.
+Inspect at 100% and at 63.5 × 88.9 mm. Turn the proof both ways. Check suit, colour, readable corners, clear bands, open hatching and the waist join. Save passed proofs in preview/. Show the first court and ace together to the maker.
 
-With 17 accepted originals, collect 13 ranks per suit and two Jokers in finished/3-Cards-PNG/ using names like QS.png and 10C.png. Add the chosen reverse as BACK.png. Arrange the 54 faces in a 9 × 6 grid as preview/contact-sheet.png. Compare neighbours and get Vladik’s approval before [printing](../print-and-cut/SKILL.md).
+With 17 accepted originals, collect 13 ranks per suit and two Jokers in finished/3-Cards-PNG/ using names like QS.png and 10C.png. Add the chosen reverse as BACK.png. Arrange the 54 faces in a 9 × 6 grid as preview/contact-sheet.png. Compare neighbours and get the maker’s approval before [printing](../print-and-cut/SKILL.md).
 
 **Log** — Record deck, ID, proof location, layout fixes, approval and next step in LOG.md. A placement fix costs no try. Send drawing faults back to [make-figure](../make-figure/SKILL.md).
